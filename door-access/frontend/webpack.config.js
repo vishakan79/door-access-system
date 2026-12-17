@@ -16,6 +16,7 @@ const root = import.meta.dirname
 
 export default (_env, argv) => {
   const prod = argv.mode === 'production'
+  process.env.NODE_ENV = prod ? 'production' : 'development' // Babel reads this to pick the production React runtime
   return {
     entry: './src/index.js',
     output: {
