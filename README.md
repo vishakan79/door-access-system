@@ -9,11 +9,11 @@ Admin console to manage employees, RFID cards and door access (Allowed / Not All
 
 ```bash
 # Backend (in-memory H2 database with sample data): http://localhost:8080
-cd backend
+cd door-access/backend
 ./mvnw spring-boot:run
 
 # Frontend: http://localhost:5173
-cd frontend
+cd door-access/frontend
 npm install
 npm run dev
 ```
@@ -44,28 +44,28 @@ Tables are created by Flyway migrations (`db/migration/{h2,mysql,postgresql}`) w
 
 **Login API returns a token (Postman)**
 
-![Login API](docs/screenshots/01-postman-login.png)
+![Login API](door-access/docs/screenshots/01-postman-login.png)
 
 **Employee list API (Postman)**
 
-![Employee list API](docs/screenshots/02-postman-employees.png)
+![Employee list API](door-access/docs/screenshots/02-postman-employees.png)
 
 **Access history API (Postman)**
 
-![Access history API](docs/screenshots/03-postman-access-logs.png)
+![Access history API](door-access/docs/screenshots/03-postman-access-logs.png)
 
 **Backend live on Render, connected to Neon, migrations applied**
 
-![Render backend live](docs/screenshots/04-render-backend-live.png)
+![Render backend live](door-access/docs/screenshots/04-render-backend-live.png)
 
 **Frontend ready on Vercel**
 
-![Vercel frontend](docs/screenshots/05-vercel-frontend-ready.png)
+![Vercel frontend](door-access/docs/screenshots/05-vercel-frontend-ready.png)
 
 **`employees` table in MySQL**
 
-![MySQL employees table](docs/screenshots/06-mysql-employees-table.png)
+![MySQL employees table](door-access/docs/screenshots/06-mysql-employees-table.png)
 
 **Neon database `door-access` active (PostgreSQL, used in deployment)**
 
-![Neon database](docs/screenshots/07-neon-database-active.png)
+![Neon database](door-access/docs/screenshots/07-neon-database-active.png)
