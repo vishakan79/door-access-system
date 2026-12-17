@@ -225,6 +225,6 @@ The Employee ID already belongs to another employee, so the form shows the error
 
 ![Neon database](door-access/docs/screenshots/07-neon-database-active.png)
 
-**`employees` table in MySQL**
+**MySQL database used for local development and testing (MySQL Workbench)**
 
 ![MySQL employees table](door-access/docs/screenshots/06-mysql-employees-table.png)
